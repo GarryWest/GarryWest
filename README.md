@@ -4,7 +4,7 @@
 Welcome to my analytics portfolio. This space highlights **end‑to‑end ETL pipelines and dashboards** built to demonstrate applied skills in **Python, SQL, Power BI, and Azure**. Each project is designed to be recruiter‑friendly, reproducible, and aligned with real‑world datasets in finance and healthcare.
 
 ## Healthcare Analytics
-### 🏥 [Healthcare ETL + Dashboard](../../../Medicare-Reimbursement-Analysis)
+### 🏥 [Medicare Reimbursement Analysis](../../../Medicare-Reimbursement-Analysis)
 - **Goal:** Process CMS sample claims and healthcare quality datasets into structured tables and dashboards.  
 - **Stack:** Python, SQL Server, Power BI.  
 - **Status:** 🚧 In Progress — ETL setup and initial datasets downloaded.  
